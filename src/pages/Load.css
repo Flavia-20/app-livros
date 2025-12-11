@@ -1,0 +1,21 @@
+
+.LoadDiv{
+  min-height: 96vh;
+  min-width: 100vw;
+  background-color: #5d02696c;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.AppLogo {
+    height: 50vmin;
+    pointer-events: none;
+  }
+
+.AppLoad{
+    height: 10vmin;
+    pointer-events: none;
+  }
+  
