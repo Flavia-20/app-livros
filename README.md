@@ -1,3 +1,83 @@
+# App Livros
+
+Aplicação web front-end desenvolvida em React (inicializada com Create React App) para o projeto **App Livros**. O sistema utiliza roteamento no lado do cliente (*Single Page Application*) para gerenciar a navegação entre as telas da aplicação.
+
+## Telas e Rotas
+
+A navegação é gerenciada em `src/App.js` através do `react-router-dom`:
+
+- **`/` (`Load`):** Tela inicial / de carregamento.
+- **`/Login` (`Login`):** Tela de autenticação de usuário.
+- **`/Cadastro` (`Cadastro`):** Tela de cadastro de novos usuários.
+
+*(Nota: o arquivo `App.js` também prevê a futura inclusão das rotas `Home` e `Perfil`, atualmente comentadas no código.)*
+
+## Tecnologias Utilizadas
+
+- **Biblioteca Front-end:** React 18 (`react`, `react-dom`)
+- **Roteamento:** React Router DOM v6 (`react-router-dom`)
+- **Tooling / Build:** Create React App (`react-scripts`)
+- **Estilização:** CSS3
+- **Testes:** Jest e React Testing Library (`@testing-library/react`, `@testing-library/jest-dom`, `@testing-library/user-event`)
+- **Monitoramento de Performance:** Web Vitals (`web-vitals`)
+
+## Estrutura Principal
+
+```text
+app-livros/
+├── public/
+│   └── index.html          # Template HTML principal
+├── src/
+│   ├── pages/
+│   │   ├── Load            # Página inicial / carregamento
+│   │   ├── Login           # Página de login
+│   │   └── Cadastro        # Página de cadastro
+│   ├── App.js              # Configuração de rotas e estrutura principal
+│   ├── App.css             # Estilos do componente App
+│   ├── index.js            # Ponto de entrada da aplicação React
+│   └── index.css           # Estilos globais
+├── package.json            # Dependências e scripts do projeto
+└── README.md
+```
+
+## Como Rodar o Projeto
+
+### Pré-requisitos
+
+- [Node.js](https://nodejs.org/) instalado (com `npm` incluso)
+
+### Passo a passo
+
+1. Clone o repositório:
+   ```bash
+   git clone [https://github.com/Flavia-20/app-livros.git](https://github.com/Flavia-20/app-livros.git)
+   cd app-livros
+   ```
+
+2. Instale as dependências:
+   ```bash
+   npm install
+   ```
+
+3. Inicie o servidor de desenvolvimento:
+   ```bash
+   npm start
+   ```
+
+4. Acesse no navegador:
+   ```text
+   http://localhost:3000
+   ```
+
+## Scripts Disponíveis
+
+- **`npm start`**: Executa a aplicação em modo de desenvolvimento com recarregamento automático ao salvar alterações.
+- **`npm test`**: Inicia o executor de testes em modo interativo (*watch mode*).
+- **`npm run build`**: Gera a build otimizada e minificada para produção na pasta `build/`.
+- **`npm run eject`**: Expõe as configurações internas do Create React App (webpack, Babel, ESLint). Operação irreversível.
+
+
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
